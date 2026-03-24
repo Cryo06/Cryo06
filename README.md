@@ -26,6 +26,7 @@ MSc Cybersecurity student with hands-on work in secure application design, penet
 - Burp Suite
 - python
 - SIEM (Sentinal , splunk)
+- kali linux
 
 ## Contact
 - LinkedIn:[ ](https://www.linkedin.com/in/krishna-goel-b473053b3/)
